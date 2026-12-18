@@ -1,7 +1,7 @@
 xmap <leader>f <Plug>(coc-format-selected)
 nmap <leader>f <Plug>(coc-format)
 
-let s:fmt = '*.js,*.jsx,*.ts,*.tsx,*.json,*.css,*.md,*.java,*.py,*.c,*.cpp'
+let s:fmt = '*.js,*.jsx,*.ts,*.tsx,*.json,*.css,*.md,*.java,*.py,*.c,*.cpp,*.html'
 
 function! FormatNotice() abort
   redraw
