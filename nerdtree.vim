@@ -19,6 +19,6 @@ let g:nerdtree_vis_confirm_append_arglist = 0
 let g:nerdtree_vis_confirm_set_arglist = 0
 
 " --- General NERDTree Quality-of-Life ---
-let NERDTreeShowHidden = 1          " Show dotfiles (like .env, .gitignore)
+let NERDTreeShowHidden = 0          " Show dotfiles (like .env, .gitignore)
 let NERDTreeMinimalUI = 1           " Hide the 'Press ? for help' banner
 let NERDTreeQuitOnOpen = 0          " Keep NERDTree open when opening files
