@@ -5,7 +5,7 @@ let s:fmt = '*.js,*.jsx,*.ts,*.tsx,*.json,*.css,*.md,*.java,*.py,*.c,*.cpp,*.htm
 
 function! FormatNotice() abort
   redraw
-  echo '[code formatter] Formatted: ' . expand('%:t')
+  echo 'Formatted: ' . expand('%:t')
   call timer_start(2000, {-> execute('echo ""', '')})
 endfunction
 
